@@ -1,0 +1,73 @@
+@import "_reset";
+@import "_header-top";
+@import "_marketing";
+@import "_services";
+@import "_about";
+@import "_question";
+@import "_delivery";
+@import "_footer";
+body {
+	font-family: "Rubik", sans-serif;
+	color: #1d1d1b;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 1.4;
+}
+
+.wrapper {
+	min-height: 100%;
+	display: flex;
+	flex-direction: column;
+	overflow: hidden;
+}
+.container {
+	max-width: 1440px;
+	padding: 0 10px;
+	margin: 0 auto;
+}
+.call-btn {
+	display: inline-block;
+	padding: 20px 36px;
+	background-color: #27ae60;
+	text-align: center;
+	color: #fff;
+	font-weight: 500;
+	font-size: 22px;
+	border-radius: 8px;
+	transition: 0.3s ease;
+	&:hover {
+		background-color: #0e8640;
+	}
+}
+.section {
+	padding-top: 80px;
+}
+.section__title {
+	font-size: 42px;
+	font-weight: 500;
+	line-height: 1.2;
+	color: inherit;
+	margin-bottom: 60px;
+}
+@media (max-width: 1000px) {
+	.section {
+		padding-top: 40px;
+	}
+	.section__title {
+		margin-bottom: 25px;
+		font-size: 30px;
+	}
+}
+@media (max-width: 724px) {
+	.call-btn {
+		font-size: 16px;
+	}
+}
+@media (max-width: 444px) {
+	.section {
+		padding-top: 25px;
+	}
+	.section__title {
+		font-size: 24px;
+	}
+}

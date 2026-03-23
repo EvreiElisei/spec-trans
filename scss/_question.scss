@@ -1,0 +1,156 @@
+.question {
+	margin-top: 80px;
+	background-color: #f8f8f8;
+	padding: 56px 0;
+	.question__inner {
+		display: flex;
+		justify-content: space-between;
+		gap: 20px;
+		position: relative;
+	}
+	.question__content {
+		margin-top: 30px;
+		flex-basis: 490px;
+	}
+	.section__title {
+		margin-bottom: 20px;
+	}
+	.question__doit {
+		font-size: 28px;
+		color: #27ae60;
+		margin-bottom: 25px;
+	}
+	.question__text {
+		font-size: 22px;
+		font-weight: 300;
+		margin-bottom: 52px;
+	}
+	.form-box {
+		flex-basis: 686px;
+		position: relative;
+		&::before {
+			position: absolute;
+			content: "";
+			background-color: #27ae60;
+			width: 318px;
+			height: calc(100% + 112px);
+			top: -56px;
+			z-index: 1;
+			right: 50%;
+			transform: translateX(50%);
+		}
+	}
+	.form {
+		position: relative;
+		z-index: 2;
+		display: flex;
+		flex-direction: column;
+		padding: 45px;
+		padding-bottom: 30px;
+		background-color: #fff;
+		border-radius: 12px;
+	}
+	.input {
+		padding: 24px;
+		padding-right: 30px;
+		font-size: 18px;
+		border: 1px #ddd solid;
+		border-radius: 6px;
+		margin-bottom: 20px;
+		&::placeholder {
+			font-size: 18px;
+			color: #8c8d94;
+			font-family: inherit;
+			font-weight: 400;
+		}
+		transition: 0.3s ease;
+	}
+	.textarea {
+		padding: 24px;
+		padding-right: 30px;
+		font-size: 18px;
+		width: 100%;
+		height: 172px;
+		border: 1px #ddd solid;
+		border-radius: 6px;
+		resize: none;
+		transition: 0.3s ease;
+		margin-bottom: 42px;
+		&::placeholder {
+			font-size: 18px;
+			color: #8c8d94;
+			font-family: inherit;
+			font-weight: 400;
+		}
+	}
+	.input:focus,
+	.textarea:focus {
+		border-color: #27ae60;
+	}
+	.form__footnote {
+		font-size: 15px;
+	}
+	@media (max-width: 1200px) {
+		.form-box {
+			flex-basis: 640px;
+		}
+	}
+	@media (max-width: 1000px) {
+		margin-top: 40px;
+		padding: 40px 0;
+		.question__inner {
+			display: block;
+		}
+		.question__content {
+			margin-bottom: 30px;
+		}
+		.form-box::before {
+			display: none;
+		}
+		.form__footnote {
+			text-align: center;
+		}
+		.call-btn {
+			width: 100%;
+		}
+	}
+	@media (max-width: 744px) {
+		.question__doit {
+			margin-bottom: 8px;
+			font-size: 20px;
+		}
+		.question__text {
+			margin-bottom: 30px;
+			font-size: 18px;
+		}
+		.form {
+			padding: 20px 15px;
+		}
+		.input {
+			margin-bottom: 15px;
+			font-size: 16px;
+			&::placeholder {
+				font-size: inherit;
+			}
+		}
+		.textarea {
+			margin-bottom: 20px;
+			font-size: 16px;
+			&::placeholder {
+				font-size: inherit;
+			}
+		}
+	}
+	@media (max-width: 725px) {
+		.section__title {
+			margin-bottom: 12px;
+		}
+	}
+	@media (max-width: 480px) {
+		padding: 20px;
+	}
+	@media (max-width: 440px) {
+		margin-top: 25px;
+		padding-top: 1px;
+	}
+}

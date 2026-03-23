@@ -1,0 +1,49 @@
+.marketing__cardholder {
+	display: flex;
+	justify-content: space-between;
+	gap: 10px;
+}
+.marketing__card {
+	padding: 25px;
+	border: 1px #a8a8a8 solid;
+	border-radius: 8px;
+	flex-basis: 273px;
+	display: flex;
+	align-items: center;
+}
+.marketing__img {
+	margin-right: 20px;
+}
+.marketing__text {
+	font-size: 14px;
+	font-weight: 500;
+	color: #393838;
+	span {
+		color: #27ae60;
+	}
+}
+@media (max-width: 1200px) {
+	.marketing__cardholder {
+		flex-wrap: wrap;
+		justify-content: center;
+	}
+	.marketing__card {
+		padding: 20px;
+	}
+	.marketing__img {
+		margin-right: 10px;
+	}
+}
+@media (max-width: 724px) {
+	.marketing__cardholder {
+		flex-direction: column;
+	}
+	.marketing__card {
+		max-height: 120px;
+	}
+}
+@media (max-width: 444px) {
+	.marketing__card {
+		max-height: 88px;
+	}
+}
